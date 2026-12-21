@@ -2,11 +2,24 @@
 
 **A Workforce Skills Intelligence model for a fictional bank, built with O\*NET, US labour market data and Python.**
 
-📖 Read the full write-up on Medium: https://medium.com/@cheryltansy/do-we-have-enough-ai-skills-building-a-workforce-skills-intelligence-model-for-a-bank-1c12e5f3ebda
+📖 Read the full write-up on Medium: https://cheryltansy.medium.com/do-we-have-enough-ai-skills-a-workforce-skills-intelligence-framework-for-a-bank-simulated-1c12e5f3ebda?postPublishedType=initial
 
 > All employee, skill rating and learning data in this repository is synthetic. No employer or real employee data was used.
 
 \---
+
+## Dashboard
+
+A three-page Power BI dashboard (file: `ai_skills_dashboard.pbix`). Each page title states its finding. All data is synthetic.
+
+**1. AI readiness: 398 people short of target**
+![AI readiness](page1_ai_readiness.png)
+
+**2. Critical skills: only 3 of 90 Model Risk Analysts meet Level 4 in model validation**
+![Critical skills](page2_critical_skills.png)
+
+**3. Learning impact: course completers gained about 15 points, others about 5**
+![Learning impact](page3_learning_impact.png)
 
 ## The problem
 
@@ -162,13 +175,15 @@ Other core skills in AI-critical roles have 36% to 50% coverage.
 
 ## Tools
 
-Python · pandas · NumPy · Power BI (dashboard in progress)
+Python · pandas · NumPy · Power BI
 
-## Attribution
+## Data and credits
 
-This project includes information from the [O\*NET 31.0 Database](https://www.onetcenter.org/database.html) by the U.S. Department of Labor, Employment and Training Administration (USDOL/ETA). Used under the [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) license. O\*NET® is a trademark of USDOL/ETA. I have modified all or some of this information. USDOL/ETA has not approved, endorsed, or tested these modifications.
+All employee, learning and skill-rating data in this project is synthetic. No employer data was used.
 
-Role proportions come from the U.S. Bureau of Labor Statistics [Occupational Employment and Wage Statistics](https://www.bls.gov/oes/).
+- O*NET 31.0 Database, US Department of Labor, Employment and Training Administration (USDOL/ETA), used under CC BY 4.0. I have modified all or some of this information. USDOL/ETA has not approved, endorsed, or tested these modifications.
+- Role proportions: US Bureau of Labor Statistics, Occupational Employment and Wage Statistics, May 2025.
+- SkillsFuture Singapore, Skills Framework dataset, accessed December 2026. Used for comparison only and not included in this repository.
 
 The MIT License in this repository covers the code only.
 
