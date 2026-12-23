@@ -2,7 +2,7 @@
 
 **A Workforce Skills Intelligence model for a fictional bank, built with O\*NET, US labour market data and Python.**
 
-📖 Read the full write-up on Medium: https://cheryltansy.medium.com/do-we-have-enough-ai-skills-a-workforce-skills-intelligence-framework-for-a-bank-simulated-1c12e5f3ebda?postPublishedType=initial
+📖 Read the full write-up on Medium: https://cheryltansy.medium.com/do-we-have-enough-ai-skills-a-workforce-skills-intelligence-framework-for-a-bank-simulated-1c12e5f3ebda
 
 > All employee, skill rating and learning data in this repository is synthetic. No employer or real employee data was used.
 
@@ -170,6 +170,7 @@ Other core skills in AI-critical roles have 36% to 50% coverage.
 * Skill definitions and requirements need validation by subject matter experts.
 * Role proportions reflect US banking, not a specific organisation or Singapore.
 * Manager ratings can be biased. Critical skills need stronger evidence, such as assessments.
+* The 20 AI skills have not yet been validated against Singapore's SkillsFuture Skills Framework.
 
 **A production version would need** approved internal skill definitions, secure HR data integration, rating calibration across managers, privacy controls and regular refreshes.
 
